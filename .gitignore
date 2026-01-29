@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+programs/target/
+
+# Environment files
+.env
+.env.local
+*.local
+*-keypair.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Next.js
+app/.next/
+app/out/

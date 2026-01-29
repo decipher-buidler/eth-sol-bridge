@@ -1,0 +1,10 @@
+[workspace]
+members = [
+    "decipher-token",
+    "defi-world"
+]
+resolver = "2"
+
+[workspace.dependencies]
+anchor-lang = "0.30.1"
+anchor-spl = "0.30.1"
